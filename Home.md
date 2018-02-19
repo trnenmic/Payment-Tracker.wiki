@@ -17,10 +17,10 @@ When the user types "quit", the program should exit.
 You may need to make some assumptions. For example, if the user enters invalid input, you can choose to display an error message or quit the program. For each assumption you make, write it down in a readme.txt and include it when you submit the project.
 
 Things you may consider using:
-• Unit testing
-• Threadsafe code
-• Documentation
-• Programming patterns
+* Unit testing
+* Threadsafe code
+* Documentation
+* Programming patterns
 
 Please put your code in a bitbucket/github repository. We should be able to build and run your program easily (you may wish to use Maven, Ant, etc). Include instructions on how to run your program.
 
