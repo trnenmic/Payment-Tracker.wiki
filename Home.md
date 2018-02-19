@@ -26,5 +26,6 @@ Please put your code in a bitbucket/github repository. We should be able to buil
 
 ## Optional bonus question
 Allow each currency to have the exchange rate compared to USD configured. When you display the output, write the USD equivalent amount next to it, for example:
+
 ![Optional bonus image](https://i.imgur.com/JU2ilqS.png)
 
